@@ -1,125 +1,173 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>My Portfolio</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <header>
-            <h1>Devaannamalai R</h1>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#achievements">Achievements</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-    
-        </header>
-        <section id="about">
-            <div class="container">
-                <h2>About Me</h2>
-                <p>
-                    I am a Computer Science student at KIT with a strong interest in problem-solving and software development. I have solved over <strong>320 problems</strong> on LeetCode and actively participate in competitive programming, with a CodeChef rating of <strong>1,341</strong> and a LeetCode contest rating of <strong>1,445</strong>.
-                </p>
-                <p>
-                    I have hands-on experience in building web applications, including a dynamic and content-rich leaderboard project. My tech stack includes <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, <strong>Node.js</strong>, <strong>MongoDB</strong>, and <strong>React</strong>.
-                </p>
-                <p>
-                    I am passionate about creating impactful software and constantly improving my skills through projects and competitive programming.
-                </p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Devaannamalai R | Backend Software Engineer</title>
+  <meta name="description" content="Devaannamalai R, Junior Software Engineer at Avlino. Container terminal planning, Java and Scala backend development, and selected projects.">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="canonical" href="https://deva565.github.io/portfolio/">
+  <meta property="og:title" content="Devaannamalai R | Software Engineer">
+  <meta property="og:description" content="Backend engineering for container terminals, plus GoKerf and The Daily Edition.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://deva565.github.io/portfolio/">
+  <meta property="og:image" content="https://deva565.github.io/portfolio/terminal.webp">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="dm-700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.39.97.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.19 1.19a11.2 11.2 0 0 1 5.81 0c2.22-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.78.11 3.08.74.82 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.17c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm1.5 8.3v10.4h3.2V9.3zm1.6-5.2a1.87 1.87 0 1 0 .01 3.74 1.87 1.87 0 0 0-.01-3.74zm4 5.2v10.4h3.2v-5.2c0-1.4.27-2.68 1.95-2.68s1.7 1.53 1.7 2.78v5.1h3.2v-5.76c0-2.84-.61-4.92-3.84-4.92-1.55 0-2.59.85-3.04 1.67h-.04V9.3z"/></symbol>
+  </svg>
+  <a class="skip" href="#overview">Skip to content</a>
+  <header>
+    <div class="frame bar">
+      <a class="brand" href="#overview"><img width="35" height="35" src="mark.svg" alt="">Devaannamalai R</a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+      </nav>
+      <a class="button contact-link" href="#contact">Get in touch <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <button class="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="frame hero" id="overview" aria-labelledby="intro">
+      <div class="hero-copy">
+        <div class="label kicker">Backend engineering</div>
+        <h1 id="intro">Hi, I’m Deva<span>.</span></h1>
+        <p class="role">Junior Software Engineer at <strong>Avlino</strong></p>
+        <p class="summary">I build backend systems that help container terminals decide which containers to move, where to put them and what to do when plans change.</p>
+        <div class="actions">
+          <a href="#projects" class="button primary">View projects <svg aria-hidden="true"><use href="#down"/></svg></a>
+          <a href="https://github.com/deva565" class="social" aria-label="GitHub profile" title="GitHub"><svg aria-hidden="true"><use href="#git"/></svg></a>
+          <a href="https://www.linkedin.com/in/devadev565/" class="social" aria-label="LinkedIn profile" title="LinkedIn"><svg aria-hidden="true"><use href="#in"/></svg></a>
+        </div>
+      </div>
+      <img class="harbor" src="terminal.webp" alt="A dockside crane lifting an orange container beside a cargo ship" width="1520" height="1013" fetchpriority="high">
+    </section>
+    <div class="frame stack" role="group" aria-label="Core technologies">
+      <span><svg viewBox="0 0 36 40" aria-hidden="true"><path fill="#e64b24" d="M21 0c4 8-17 10-5 19C9 10 28 9 21 0Zm7 6C9 13 24 15 18 21c10-6-5-6 10-15Z"/><path fill="#33648a" d="M13 19c-15 4 7 4 14 1-4 4-26 5-24 2q1-2 10-3M8 25c-1 2 12 2 16 0l2 1c-4 2-23 3-18-1m3 4c-2 2 8 2 11 0l3 1c-4 3-21 3-14-1M1 34q1-2 7-2c-13 4 17 4 23 0-2 5-33 6-30 2m6 4q19 1 27-4-5 7-27 4m20-16c9-3 7 5-2 9 11-2 12-14 2-9"/></svg>Java</span>
+      <span><svg viewBox="0 0 32 36" fill="#da3135" aria-hidden="true"><path d="M5 5q19-1 22-5v9Q24 13 5 14zm0 11q19-1 22-5v9q-3 4-22 5zm0 11q19-1 22-5v9q-3 4-22 5z"/></svg>Scala</span>
+      <span><svg viewBox="0 0 32 36" fill="none" stroke="#1c2530" stroke-width="2.7" aria-hidden="true"><circle cx="10" cy="18" r="6"/><circle cx="10" cy="5" r="3.7"/><circle cx="10" cy="31" r="3.7"/><circle cx="24" cy="10" r="3.7"/><circle cx="24" cy="26" r="3.7"/><path d="M10 9v3m0 12v3m5-12 6-3m-6 9 6 3"/></svg>Apache Kafka</span>
+      <span><svg viewBox="0 0 32 34" fill="#356993" aria-hidden="true"><ellipse cx="16" cy="6" rx="13" ry="5"/><path d="M3 9.5c5 5 21 5 26 0v6c-4 6-22 6-26 0zm0 8c5 5 21 5 26 0v5c-4 6-22 6-26 0zm0 7c5 5 21 5 26 0v4c-4 6-22 6-26 0z"/></svg>SQL</span>
+      <span><svg viewBox="0 0 32 32" aria-hidden="true"><path id="snake" fill="#3478ab" fill-rule="evenodd" d="M16 1q-7 0-7 4v3h7v1H5Q1 9 1 16t4 7h3v-4q0-4 5-4h6q4 0 4-4V5q0-4-7-4zm-3.7 2.7a1.3 1.3 0 1 0 .01 2.6 1.3 1.3 0 0 0-.01-2.6"/><path fill="#f5bd32" transform="rotate(180 16 16)" fill-rule="evenodd" d="M16 1q-7 0-7 4v3h7v1H5Q1 9 1 16t4 7h3v-4q0-4 5-4h6q4 0 4-4V5q0-4-7-4zm-3.7 2.7a1.3 1.3 0 1 0 .01 2.6 1.3 1.3 0 0 0-.01-2.6"/></svg>Python</span>
+      <span><svg viewBox="0 0 32 32" aria-hidden="true"><rect fill="#3178c6" width="32" height="32" rx="3"/><path fill="white" d="M6 14h13v3h-5v12h-3V17H6zm23 4q-5-3-6 0c0 2 7 2 7 7q0 6-10 4v-4q6 3 7 0c0-2-7-2-7-7q0-6 9-4z"/></svg>TypeScript</span>
+    </div>
+    <section id="experience" class="frame section" aria-labelledby="work-heading">
+      <div class="heading"><h2 id="work-heading">Experience<span>.</span></h2></div>
+      <article class="job">
+        <div class="period"><span class="label">May 2026 – Present</span><span>Bengaluru, India</span></div>
+        <div class="details">
+          <h3>Junior Software Engineer <span class="company">at Avlino</span></h3>
+          <p>I work on planning software for container yards. When a new plan starts, the system has to account for what actually happened on the ground.</p>
+          <ul>
+            <li>Implemented feedback from previous plans so unfinished moves can carry forward without rescheduling completed work.</li>
+            <li>Fixed a time comparison that prevented the planner from identifying containers that had stayed in the yard beyond a configured limit.</li>
+            <li>Trace production logs across threads and replay events locally to investigate unexpected planning decisions.</li>
+          </ul>
+          <details id="demo">
+            <summary>Try a planning example <span aria-hidden="true">+</span></summary>
+            <div class="demo-content">
+              <p>Mark a move complete to see what carries into the next plan. This simplified example uses fictional data.</p>
+              <fieldset><legend>Completed moves</legend>
+                <label><input type="checkbox" checked value="A12"> Move A12</label>
+                <label><input type="checkbox" value="B07"> Move B07</label>
+                <label><input type="checkbox" value="C19"> Move C19</label>
+              </fieldset>
+              <div class="output"><strong>Next plan</strong> <output aria-live="polite">B07, C19</output><button type="button">Reset</button></div>
             </div>
-        </section>        
-        <section id="skills">
-            <div class="container">
-                <h2>Skills</h2>
-                <ul class="skills-list">
-                    <li><strong>Programming Languages:</strong> Python, C++, JavaScript</li>
-                    <li><strong>Web Development:</strong> HTML, CSS, Node.js, React, MongoDB</li>
-                    <li>
-                        <strong>Problem-Solving:</strong> 
-                        <a href="https://leetcode.com/devadev565/" target="_blank">LeetCode</a>, 
-                        <a href="https://www.codechef.com/users/devadev565" target="_blank">CodeChef</a>
-                    </li>
-                    <li><strong>Tools & Platforms:</strong> Git, GitHub, Visual Studio Code</li>
-                    <li><strong>Soft Skills:</strong> Teamwork, Communication, Problem Analysis</li>
-                </ul>
-                <h3>Problems Solved</h3>
-                <img src="assets/images/leetcode-stats.png" alt="LeetCode Problems Solved" style="max-width: 100%; height: auto; margin-top: 20px;">
-            </div>
-        </section>       
-        <section id="projects">
-            <div class="container">
-                <h2>Projects</h2>
-                <div class="project-list">
-                    <!-- Project 1 -->
-                    <div class="project-item">
-                        <h3>Dynamic Leaderboard</h3>
-                        <p>
-                            A feature-rich leaderboard application designed for college students, allowing them to view and rank based on various metrics. Built using:
-                        </p>
-                        <ul>
-                            <li>Frontend: HTML, CSS, React</li>
-                            <li>Backend: Node.js, MongoDB</li>
-                        </ul>
-                        <a href="https://github.com/deva565/leaderboard" target="_blank" class="btn">View Code</a>
-                    </div>
-        
-                    <!-- Project 2 -->
-                    <div class="project-item">
-                        <h3>Dynamic To-Do List</h3>
-                        <p>
-                            A to-do list website with dynamic loading capabilities, allowing users to seamlessly add, edit, and delete tasks. The application provides a responsive and interactive user interface. Built using:
-                        </p>
-                        <ul>
-                            <li>Frontend: HTML, CSS, JavaScript</li>
-                            <li>Backend: Node.js</li>
-                            <li>Database: MongoDB</li>
-                        </ul>
-                        <a href="https://github.com/deva565/TO-DO-List" target="_blank" class="btn">View Code</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        </section>
-        
-        <section id="achievements">
-            <div class="container">
-                <h2>Achievements</h2>
-                <p>Here are some of my milestones on LeetCode:</p>
-                <div class="badges">
-                    <img src="assets/images/leetcode-badge-50days.gif" alt="Badge 1" class="badge">
-                    <img src="assets/images/leetcode-badge-100days.gif" alt="Badge 2" class="badge">
-                    <img src="assets/images/Introduction_to_pandas.gif" alt="Badge 3" class="badge">
-                </div>
-            </div>
-        </section>
-        
-        <section id="contact">
-            <div class="container">
-                <h2>Contact Me</h2>
-                <p>If you'd like to connect or collaborate, feel free to reach out!</p>
-                <div class="contact-links">
-                    <a href="https://linkedin.com/in/devadev565" target="_blank" class="contact-link">
-                        <img src="assets/icons/linkedin.png" alt="LinkedIn" class="contact-icon"> LinkedIn
-                    </a>
-                    <a href="https://github.com/deva565" target="_blank" class="contact-link">
-                        <img src="assets/icons/github.png" alt="GitHub" class="contact-icon"> GitHub
-                    </a>
-                    <a href="mailto:devaannamalai56@gmail.com" class="contact-link">
-                        <img src="assets/icons/gmail.png" alt="Gmail" class="contact-icon"> Gmail
-                    </a>
-                </div>
-            </div>
-        </section>
-        
-        <footer id="footer">
-            © 2024 Devaannamalai
-        </footer>
-    </body>
+          </details>
+        </div>
+      </article>
+      <article class="job">
+        <div class="period"><span class="label">Jun 2025 – Apr 2026</span><span>Bengaluru, India</span></div>
+        <div class="details">
+          <h3>Software Engineer Intern <span class="company">at Avlino</span></h3>
+          <p>I built Java and Python data pipelines for a planning engine, preparing inputs for the solver and transforming results for downstream teams.</p>
+          <ul><li>Built a configurable input generator to test changes in operating conditions.</li><li>Worked with the optimization team to translate mathematical constraints into backend logic.</li></ul>
+        </div>
+      </article>
+    </section>
+    <section id="projects" class="frame section" aria-labelledby="projects-heading">
+      <div class="heading"><h2 id="projects-heading">Selected projects<span>.</span></h2></div>
+      <div class="cards">
+        <article class="card">
+          <div class="art"><img loading="lazy" width="860" height="573" src="cabinet.webp" alt="Exploded drawing of a cabinet with two orange drawers"></div>
+          <div class="card-text">
+            <span class="label">In development</span>
+            <h3>GoKerf</h3>
+            <p>Turning cabinet drawings into manufacturing cut lists by matching each dimension to the right part.</p>
+            <button type="button" class="text-link" data-modal="gokerf">Read case study <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art"><img loading="lazy" width="860" height="573" src="news.webp" alt="A local newspaper and a mobile news reader"></div>
+          <div class="card-text">
+            <span class="label">Android testing</span>
+            <h3>The Daily Edition</h3>
+            <p>A hyperlocal news app that brings reporting from multiple publishers into one feed for readers in Tamil Nadu.</p>
+            <button type="button" class="text-link" data-modal="daily">Read case study <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </article>
+      </div>
+      <h3 class="subhead">Public code</h3>
+      <a class="code" href="https://github.com/deva565/leaderboard"><svg aria-hidden="true"><use href="#git"/></svg><strong>Leaderboard</strong><span>Overall and platform rankings with Express and MongoDB.</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="code" href="https://github.com/deva565/zeotap"><svg aria-hidden="true"><use href="#git"/></svg><strong>Customer segmentation</strong><span>Jupyter notebooks for clustering and customer similarity analysis.</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </section>
+    <section id="skills" class="frame section" aria-labelledby="skills-heading">
+      <div class="heading"><h2 id="skills-heading">Skills<span>.</span></h2></div>
+      <dl class="skills">
+        <div><dt>Backend</dt><dd>Java, Scala, Python, Node.js, REST APIs</dd></div>
+        <div><dt>Data &amp; messaging</dt><dd>Apache Kafka, SQL, PostgreSQL, SQLite, MongoDB</dd></div>
+        <div><dt>Systems</dt><dd>Distributed systems, event-driven architecture, concurrency, optimization algorithms, production debugging</dd></div>
+        <div><dt>Web &amp; mobile</dt><dd>TypeScript, React, React Native, Expo</dd></div>
+        <div><dt>Education</dt><dd>Bachelor of Engineering<br>Karpagam Institute of Technology, 2022–2026</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="frame">
+      <div class="label kicker">Contact</div>
+      <h2>Get in touch<span>.</span></h2>
+      <div class="contact-row">
+        <a class="email" href="mailto:devaannamalai56@gmail.com">devaannamalai56@gmail.com <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <button type="button" class="copy" aria-label="Copy email address" title="Copy email address"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg></button><span class="copy-status" role="status"></span>
+      </div>
+      <div class="baseline">
+        <span>© Devaannamalai R</span>
+        <a href="https://github.com/deva565">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://www.linkedin.com/in/devadev565/">LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="#overview">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="gokerf" aria-labelledby="gokerf-title">
+    <form method="dialog"><button aria-label="Close case study">×</button></form>
+    <div class="label kicker">In development</div><h2 id="gokerf-title">GoKerf</h2>
+    <h3>Which part owns this measurement?</h3>
+    <p>On a cabinet drawing, a number beside a drawer might describe the drawer front or the entire cabinet. Correctly reading the number is only the first step. A useful cut list needs the right measurement attached to the right part.</p>
+    <h3>Two independent approaches</h3>
+    <p>I keep the local drawing extractor separate from the machine learning pipeline. This lets me test each approach independently and compare their output against the same drawings.</p>
+    <h3>What I’ve verified</h3>
+    <p>I tested the local project setup on Linux with SQLite and PostgreSQL and verified that the ML pipeline loads its model. The next step is measuring part-to-dimension accuracy on annotated drawings.</p>
+  </dialog>
+  <dialog id="daily" aria-labelledby="daily-title">
+    <form method="dialog"><button aria-label="Close case study">×</button></form>
+    <div class="label kicker">Android testing</div><h2 id="daily-title">The Daily Edition</h2>
+    <h3>Local news across publishers</h3>
+    <p>A reader following one district may have to check several publications. Even when two sources cover the same place, they can use different names or label a story by town instead of district.</p>
+    <h3>Separating ingestion from reading</h3>
+    <p>The mobile app uses React Native, Expo and TypeScript. I keep aggregation in a Node.js and PostgreSQL backend so I can work on source coverage independently of the mobile interface.</p>
+    <h3>What comes next</h3>
+    <p>The Android app has entered testing. I’m working on identifying gaps in district coverage and checking whether the available feeds have recent, locally relevant stories.</p>
+  </dialog>
+</body>
 </html>
